@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import Head from "next/head";
 
 const T = {
-  bg: "#0b272b",
+  bg: "#0e3026",
   surface: "#FFFFFF",
   card: "#FFFFFF",
   cardSel: "#FFFFFF",
@@ -144,12 +144,16 @@ export default function App() {
   return (
     <>
       <Head>
-        <title>BackdPayments — {screen === "confirm" ? "Complete Your Order" : "Select Terms"}</title>
+        <title>{`BackdPayments — ${screen === "confirm" ? "Complete Your Order" : "Select Terms"}`}</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" type="image/png" href="/favicon.png" />
       </Head>
       <div style={{
-        minHeight: "100vh", background: T.bg,
+        minHeight: "100vh",
+        backgroundColor: T.bg,
+        backgroundImage: "url(/brand/bg-green.png)",
+        backgroundRepeat: "repeat",
+        backgroundAttachment: "fixed",
         display: "flex", alignItems: "flex-start", justifyContent: "center",
         padding: "20px 14px",
         fontFamily: "'Plus Jakarta Sans', -apple-system, sans-serif",
